@@ -1,0 +1,754 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #f7f9f7;
+color: #14231d;
+line-height: 1.6;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+button {
+font-family: inherit;
+}
+
+.container {
+width: min(1120px, 90%);
+margin: 0 auto;
+}
+
+/* ========================================
+NAVIGATION
+======================================== */
+
+.navbar {
+position: sticky;
+top: 0;
+z-index: 1000;
+background: #ffffff;
+border-bottom: 1px solid #e8ece9;
+}
+
+.nav-content {
+min-height: 76px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 30px;
+position: relative;
+}
+
+/* Logo */
+
+.logo {
+font-size: 28px;
+font-weight: 800;
+letter-spacing: -1.5px;
+}
+
+.logo span {
+color: #35c98b;
+}
+
+/* Navigation links */
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+.nav-links a {
+color: #52625b;
+font-size: 15px;
+font-weight: 600;
+transition: 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+color: #18ad73;
+}
+
+/* Navigation button */
+
+.nav-button {
+background: #18b978;
+color: #ffffff;
+padding: 13px 22px;
+border-radius: 10px;
+font-weight: 700;
+transition: 0.3s ease;
+}
+
+.nav-button:hover {
+background: #119c63;
+transform: translateY(-2px);
+}
+
+/* Mobile menu button */
+
+.menu-toggle {
+display: none;
+border: none;
+background: transparent;
+color: #14231d;
+font-size: 28px;
+cursor: pointer;
+padding: 5px;
+}
+
+/* ========================================
+HERO
+======================================== */
+
+.hero {
+padding: 100px 0 80px;
+background:
+radial-gradient(
+circle at 85% 20%,
+#d9f8e9 0,
+transparent 30%
+),
+#f7f9f7;
+}
+
+.hero-content {
+display: grid;
+grid-template-columns: 1.05fr 0.95fr;
+align-items: center;
+gap: 70px;
+}
+
+/* Hero text */
+
+.eyebrow,
+.section-label {
+color: #16ad70;
+font-size: 13px;
+font-weight: 800;
+letter-spacing: 2px;
+margin-bottom: 15px;
+}
+
+.hero h1 {
+font-size: clamp(48px, 6vw, 72px);
+line-height: 1.05;
+letter-spacing: -3px;
+max-width: 700px;
+}
+
+.hero h1 span {
+color: #17b978;
+}
+
+.hero-description {
+margin: 25px 0;
+color: #63716b;
+font-size: 18px;
+max-width: 560px;
+}
+
+/* Hero buttons */
+
+.hero-buttons {
+display: flex;
+align-items: center;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.primary-button {
+display: inline-block;
+background: #18b978;
+color: #ffffff;
+padding: 13px 22px;
+border-radius: 10px;
+font-weight: 700;
+transition: 0.3s ease;
+}
+
+.primary-button:hover {
+background: #119c63;
+transform: translateY(-2px);
+}
+
+.secondary-button {
+display: inline-block;
+padding: 13px 22px;
+background: #ffffff;
+border: 1px solid #cdd7d1;
+border-radius: 10px;
+font-weight: 700;
+transition: 0.3s ease;
+}
+
+.secondary-button:hover {
+border-color: #18b978;
+color: #18ad73;
+}
+
+/* Hero stats */
+
+.hero-stats {
+display: flex;
+gap: 35px;
+margin-top: 45px;
+flex-wrap: wrap;
+}
+
+.hero-stats div {
+display: flex;
+flex-direction: column;
+}
+
+.hero-stats strong {
+font-size: 23px;
+}
+
+.hero-stats span {
+color: #718079;
+font-size: 13px;
+}
+
+/* ========================================
+HERO VISUAL
+======================================== */
+
+.hero-card {
+position: relative;
+min-height: 430px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+/* Main card */
+
+.hero-main-card {
+width: min(360px, 90%);
+min-height: 310px;
+padding: 35px;
+border-radius: 25px;
+background: #14231d;
+color: #ffffff;
+box-shadow: 0 30px 70px rgba(20, 35, 29, 0.2);
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+
+.hero-main-card p {
+color: #52dba2;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 2px;
+}
+
+.hero-main-card h3 {
+font-size: 31px;
+line-height: 1.2;
+margin: 20px 0;
+}
+
+.hero-main-card small {
+color: #b9c6c0;
+}
+
+/* Progress */
+
+.campaign-progress {
+height: 8px;
+background: #33463e;
+border-radius: 20px;
+margin-bottom: 15px;
+overflow: hidden;
+}
+
+.campaign-progress div {
+width: 75%;
+height: 100%;
+background: #35c98b;
+border-radius: inherit;
+}
+
+/* Floating cards */
+
+.floating-card {
+position: absolute;
+background: #ffffff;
+padding: 15px 18px;
+border-radius: 12px;
+box-shadow: 0 15px 35px rgba(20, 35, 29, 0.12);
+font-weight: 700;
+font-size: 14px;
+z-index: 2;
+}
+
+.floating-card span {
+color: #17b978;
+margin-right: 7px;
+}
+
+.card-one {
+top: 40px;
+left: 0;
+}
+
+.card-two {
+right: 0;
+bottom: 45px;
+}
+
+/* ========================================
+TRUST / INTRO
+======================================== */
+
+.trust {
+text-align: center;
+padding: 85px 0;
+background: #ffffff;
+}
+
+.trust h2,
+.section-heading h2,
+.why-text h2,
+.cta h2 {
+font-size: clamp(34px, 4vw, 48px);
+line-height: 1.15;
+letter-spacing: -1.5px;
+}
+
+.section-description {
+color: #68766f;
+max-width: 600px;
+margin: 18px auto 0;
+}
+
+/* ========================================
+SERVICES
+======================================== */
+
+.services {
+padding: 100px 0;
+}
+
+.section-heading {
+display: flex;
+justify-content: space-between;
+align-items: flex-end;
+gap: 50px;
+margin-bottom: 50px;
+}
+
+.section-heading > p {
+max-width: 400px;
+color: #68766f;
+}
+
+/* Service grid */
+
+.service-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 18px;
+}
+
+/* Service card */
+
+.service-card {
+background: #ffffff;
+padding: 30px;
+border: 1px solid #e4ebe7;
+border-radius: 18px;
+transition: 0.3s ease;
+}
+
+.service-card:hover {
+transform: translateY(-7px);
+box-shadow: 0 18px 40px rgba(20, 35, 29, 0.08);
+}
+
+/* Service icon */
+
+.service-icon {
+width: 45px;
+height: 45px;
+border-radius: 12px;
+background: #dff8ec;
+color: #13a86c;
+display: grid;
+place-items: center;
+font-weight: 800;
+margin-bottom: 25px;
+}
+
+.service-card h3 {
+font-size: 20px;
+margin-bottom: 12px;
+}
+
+.service-card p {
+color: #718079;
+font-size: 14px;
+margin-bottom: 25px;
+}
+
+.service-card a {
+color: #13a86c;
+font-size: 14px;
+font-weight: 800;
+}
+
+/* ========================================
+WHY FUNNGRO
+======================================== */
+
+.why-funngro {
+padding: 100px 0;
+background: #14231d;
+color: #ffffff;
+}
+
+.why-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 90px;
+align-items: center;
+}
+
+/* Visual */
+
+.why-visual {
+display: grid;
+place-items: center;
+}
+
+.visual-circle {
+width: 310px;
+height: 310px;
+border-radius: 50%;
+background: #1c3329;
+border: 1px solid #315244;
+display: grid;
+place-items: center;
+}
+
+.visual-circle span {
+font-size: 150px;
+font-weight: 900;
+color: #35c98b;
+}
+
+/* Why text */
+
+.why-text h2 {
+margin-bottom: 20px;
+}
+
+.why-text h2 span {
+color: #35c98b;
+}
+
+.why-text > p:not(.section-label) {
+color: #b8c6bf;
+margin-bottom: 30px;
+}
+
+.why-text ul {
+list-style: none;
+}
+
+.why-text li {
+margin: 14px 0;
+font-weight: 600;
+}
+
+.why-text li span {
+color: #35c98b;
+margin-right: 10px;
+}
+
+/* ========================================
+CTA
+======================================== */
+
+.cta {
+padding: 110px 0;
+text-align: center;
+background: #dff8ec;
+}
+
+.cta-content {
+max-width: 750px;
+}
+
+.cta h2 {
+margin-bottom: 20px;
+}
+
+.cta p:not(.section-label) {
+color: #64736c;
+margin-bottom: 30px;
+}
+
+/* ========================================
+FOOTER
+======================================== */
+
+.footer {
+background: #101b17;
+color: #ffffff;
+padding: 55px 0 25px;
+}
+
+.footer-content {
+display: flex;
+justify-content: space-between;
+gap: 30px;
+}
+
+.footer p {
+color: #9eaaa4;
+margin-top: 8px;
+}
+
+.footer-links {
+display: flex;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+.footer-links a {
+color: #b7c2bd;
+font-size: 14px;
+transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+color: #35c98b;
+}
+
+.copyright {
+border-top: 1px solid #293831;
+margin-top: 40px;
+padding-top: 20px;
+}
+
+.copyright p {
+font-size: 13px;
+}
+.nav-content {
+    min-height: 70px;
+}
+
+.menu-toggle {
+    display: block;
+    margin-left: auto;
+}
+
+.nav-button {
+    padding: 10px 15px;
+    font-size: 13px;
+}
+
+.nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    border-bottom: 1px solid #e8ece9;
+    box-shadow: 0 10px 25px rgba(20, 35, 29, 0.08);
+}
+
+.nav-links.show {
+    display: flex !important;
+}
+
+/* Hero */
+
+.hero-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+}
+
+.hero {
+    padding: 70px 0;
+}
+
+/* Services */
+
+.service-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Section heading */
+
+.section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* Why */
+
+.why-content {
+    grid-template-columns: 1fr;
+    gap: 60px;
+}
+
+.why-visual {
+    order: 2;
+}
+
+.why-text {
+    order: 1;
+}
+.container {
+    width: min(92%, 1120px);
+}
+
+/* Navbar */
+
+.nav-content {
+    min-height: 65px;
+}
+
+.logo {
+    font-size: 25px;
+}
+
+.nav-button {
+    padding: 9px 12px;
+    font-size: 12px;
+}
+
+.nav-links {
+    top: 65px;
+}
+
+/* Hero */
+
+.hero {
+    padding: 60px 0;
+}
+
+.hero h1 {
+    font-size: 46px;
+    letter-spacing: -2px;
+}
+
+.hero-description {
+    font-size: 16px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.hero-buttons a {
+    text-align: center;
+}
+
+/* Stats */
+
+.hero-stats {
+    gap: 20px;
+}
+
+/* Hero card */
+
+.hero-card {
+    min-height: 350px;
+}
+
+.hero-main-card {
+    min-height: 280px;
+    padding: 25px;
+}
+
+.hero-main-card h3 {
+    font-size: 26px;
+}
+
+.card-one {
+    top: 15px;
+    left: 0;
+}
+
+.card-two {
+    right: 0;
+    bottom: 15px;
+}
+
+/* Sections */
+
+.trust {
+    padding: 70px 0;
+}
+
+.services {
+    padding: 75px 0;
+}
+
+.why-funngro {
+    padding: 75px 0;
+}
+
+/* Service grid */
+
+.service-grid {
+    grid-template-columns: 1fr;
+}
+
+/* Circle */
+
+.visual-circle {
+    width: 240px;
+    height: 240px;
+}
+
+.visual-circle span {
+    font-size: 110px;
+}
+
+/* Footer */
+
+.footer-content {
+    flex-direction: column;
+}
+
+.footer-links {
+    flex-direction: column;
+    gap: 12px;
+}
+html {
+    scroll-behavior: auto;
+}
+
+*,
+*::before,
+*::after {
+    transition: none !important;
+}
