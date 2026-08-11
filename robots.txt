@@ -1,4 +1,4 @@
-User-agent: *
+User-agent:
 Allow: /
 
 Sitemap: https://asakaashsahu-coder.github.io/funngro-website/sitemap.xml
